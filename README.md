@@ -1,24 +1,18 @@
 # Hi, I'm Daksh
 
-I build software, whatever the field. Full-stack engineer from Surat, India. B.Tech in Computer Engineering, 2026.
+I build software, whatever the field. In three years I have shipped five products in four fields: restaurants, social-impact funding, lost-and-found and builder communities. I find the problem, decide what is worth building, build it end to end and put it in front of people.
 
 ## Now
 
-**[Experience](https://experience.place)** is a restaurant menu platform that puts the right dishes first for each guest. AI agents edit restaurant data over MCP, and every edit is previewed before it is applied atomically. Menus are rendered on Cloudflare Workers and served as static files from R2, so guest traffic never touches the database. Pre-launch.
+**[Experience](https://experience.place)**: restaurants pay to bring every guest in, then hand them a menu that does nothing to help them choose. Experience rebuilds the menu so each guest sees what suits them first. There is no owner dashboard: AI agents set up and update each menu from whatever the owner sends. Pre-launch.
 
 ## Before
 
-- **[Tago](https://tago360.com)**: privacy-first QR lost-and-found. Finders reach an owner without installing an app or seeing their contact details.
-- **CSR platform**: registration, funding, impact tracking, certificates and PDF reports for corporate social responsibility work.
-- **Vennn**: a network where builders share current work and blockers and get useful replies.
-- **Menuly**: the first version of Experience.
-
-## Stack
-
-TypeScript · React · Next.js · Astro · TanStack Start · Hono · PostgreSQL · Drizzle · Convex · Cloudflare Workers, R2, D1, Queues, Durable Objects · Vitest · Playwright · MCP
+- **[Tago](https://tago360.com)**: a QR lost-and-found where the finder reaches the owner with no app and no personal details shared.
+- **CSR platform**: a simple way for companies to fund social-impact work and get proof it happened.
+- **Vennn**: a focused place for builders to show work in progress and ask for help.
+- **Staviya**: a product studio I started with friends. It didn't take off; the lessons went into Experience.
 
 ## How I work
 
-I direct Claude and Codex agents to build, review and score work, keep architecture decisions as ADRs, and hold a high bar for UI and motion.
-
-Most of my code lives in private repos. I'm happy to walk through it.
+AI-native. Coding agents do much of the typing; I spend my time on judgment, taste and the calls that are hard to undo. Most of my code is in private repos, and I'm happy to walk through it.
