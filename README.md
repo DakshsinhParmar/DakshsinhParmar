@@ -16,3 +16,7 @@ I build software, whatever the field. In three years I have shipped five product
 ## How I work
 
 AI-native. Coding agents do much of the typing; I spend my time on judgment, taste and the calls that are hard to undo. Most of my code is in private repos, and I'm happy to walk through it.
+
+## Open to work
+
+Internships, contract and full-time work where I can learn and contribute. Reach me through [experience.place](https://experience.place) or see the [live demo](https://experience.place/demo).
