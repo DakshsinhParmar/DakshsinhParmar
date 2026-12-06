@@ -19,4 +19,4 @@ AI-native. Coding agents do much of the typing; I spend my time on judgment, tas
 
 ## Open to work
 
-Internships, contract and full-time work where I can learn and contribute. Reach me through [experience.place](https://experience.place) or see the [live demo](https://experience.place/demo).
+Internships, contract and full-time work where I can learn and contribute. See my work in the [live demo](https://experience.place/demo).
